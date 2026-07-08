@@ -1,0 +1,57 @@
+{
+  "schema_id": "event.base",
+  "version": "v1",
+  "description": "Base event spine shared by transfusion and ICU streams. Domain-specific extensions live in transfusion.payload / icu.payload. Field names are the *post-adapter* canonical form; vendor-specific aliases are mapped in rules/schema_adapter/vendor_*.json.",
+  "spine": {
+    "domain": {
+      "type": "string",
+      "required": true,
+      "enum": ["transfusion", "icu"]
+    },
+    "patient_placeholder": {
+      "type": "string",
+      "required": true,
+      "description": "De-identified patient token. Never a real identifier."
+    },
+    "event_type": {
+      "type": "string",
+      "required": true,
+      "description": "Domain-specific event code. Enum membership is enforced by the FSM, not the parser."
+    },
+    "timestamp": {
+      "type": "string",
+      "required": true,
+      "format": "RFC3339",
+      "description": "Event time in RFC3339 (e.g. 2026-07-01T08:30:00+08:00). Unix seconds also accepted for legacy exports."
+    },
+    "operator_id_placeholder": {
+      "type": "string",
+      "required_when": "domain == transfusion",
+      "description": "De-identified operator token. Required for transfusion (双人核对 depends on it)."
+    },
+    "device_id_placeholder": {
+      "type": "string",
+      "required_when": "domain == icu",
+      "description": "De-identified device token. Required for ICU (Drift detection depends on it)."
+    },
+    "encounter_id": {
+      "type": "string",
+      "required": false,
+      "description": "Encounter identifier. Used by the cross-domain router to keep same-patient same-encounter streams ordered across wards."
+    }
+  },
+  "extensions": {
+    "transfusion": {
+      "abo": {"type": "string", "enum": ["A", "B", "AB", "O"]},
+      "rh":  {"type": "string", "enum": ["+", "-"]},
+      "lot_id": {"type": "string", "description": "Lot identifier — placeholder, not a real blood-bank ID."}
+    },
+    "icu": {
+      "sample_type": {"type": "string", "enum": ["vital_sign", "lab_sample", "alert"]},
+      "vital_sign":  {"type": "string", "description": "hr / map / spo2 / temp / ..."},
+      "value":       {"type": "number"},
+      "unit":        {"type": "string"},
+      "alert_flag":  {"type": "boolean"}
+    }
+  }
+}

@@ -1,0 +1,48 @@
+/* styles.css — minimal global styles for the M5 timeline SPA. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: #fafbfc;
+  color: #202124;
+}
+
+/* React Flow overrides — keep the chrome low-contrast so the nodes stand out. */
+.react-flow__attribution {
+  display: none !important;
+}
+
+.react-flow__controls button {
+  background: #ffffff;
+  border-bottom: 1px solid #dadce0;
+}
+
+.react-flow__node {
+  font-family: inherit;
+}
+
+.react-flow__edge-path {
+  /* Smooth edges — default style is fine; we override stroke per-edge. */
+}
+
+/* timeline-node class used by the custom node component. */
+.timeline-node.has-violation:hover {
+  transform: translateY(-1px);
+  transition: transform 80ms ease;
+}
+
+.timeline-node:hover {
+  cursor: pointer;
+}

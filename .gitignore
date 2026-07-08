@@ -1,0 +1,61 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Node
+node_modules/
+.next/
+.nuxt/
+.cache/
+dist/*.log
+dist/build.log
+
+# Go
+target/
+*.test
+*.out
+coverage/
+*.coverprofile
+
+# Build artifacts
+build/
+dist/
+coverage/
+
+# Runtime data
+data/
+logs/
+tmp/
+temp/
+*.log
+*.tmp
+*.temp
+
+# Round metadata (do NOT commit to project)
+score.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo

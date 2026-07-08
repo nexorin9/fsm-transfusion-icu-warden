@@ -1,0 +1,1352 @@
+[
+  {
+    "sample_id": "S-premature-001",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-001>"
+  },
+  {
+    "sample_id": "S-premature-002",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-002>"
+  },
+  {
+    "sample_id": "S-premature-003",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-003>"
+  },
+  {
+    "sample_id": "S-premature-004",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-004>"
+  },
+  {
+    "sample_id": "S-premature-005",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-005>"
+  },
+  {
+    "sample_id": "S-premature-006",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-006>"
+  },
+  {
+    "sample_id": "S-premature-007",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-007>"
+  },
+  {
+    "sample_id": "S-premature-008",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-008>"
+  },
+  {
+    "sample_id": "S-premature-009",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-009>"
+  },
+  {
+    "sample_id": "S-premature-010",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-010>"
+  },
+  {
+    "sample_id": "S-premature-011",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-011>"
+  },
+  {
+    "sample_id": "S-premature-012",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-012>"
+  },
+  {
+    "sample_id": "S-premature-013",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-013>"
+  },
+  {
+    "sample_id": "S-premature-014",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-014>"
+  },
+  {
+    "sample_id": "S-premature-015",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-015>"
+  },
+  {
+    "sample_id": "S-premature-016",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-016>"
+  },
+  {
+    "sample_id": "S-premature-017",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-017>"
+  },
+  {
+    "sample_id": "S-premature-018",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-018>"
+  },
+  {
+    "sample_id": "S-premature-019",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-019>"
+  },
+  {
+    "sample_id": "S-premature-020",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-020>"
+  },
+  {
+    "sample_id": "S-premature-021",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-021>"
+  },
+  {
+    "sample_id": "S-premature-022",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-022>"
+  },
+  {
+    "sample_id": "S-premature-023",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-023>"
+  },
+  {
+    "sample_id": "S-premature-024",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-024>"
+  },
+  {
+    "sample_id": "S-premature-025",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-025>"
+  },
+  {
+    "sample_id": "S-premature-026",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-026>"
+  },
+  {
+    "sample_id": "S-premature-027",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-027>"
+  },
+  {
+    "sample_id": "S-premature-028",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-028>"
+  },
+  {
+    "sample_id": "S-premature-029",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-029>"
+  },
+  {
+    "sample_id": "S-premature-030",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-030>"
+  },
+  {
+    "sample_id": "S-premature-031",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-031>"
+  },
+  {
+    "sample_id": "S-premature-032",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-032>"
+  },
+  {
+    "sample_id": "S-premature-033",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-033>"
+  },
+  {
+    "sample_id": "S-premature-034",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-034>"
+  },
+  {
+    "sample_id": "S-premature-035",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-035>"
+  },
+  {
+    "sample_id": "S-premature-036",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-036>"
+  },
+  {
+    "sample_id": "S-premature-037",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-037>"
+  },
+  {
+    "sample_id": "S-premature-038",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-038>"
+  },
+  {
+    "sample_id": "S-premature-039",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-039>"
+  },
+  {
+    "sample_id": "S-premature-040",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-040>"
+  },
+  {
+    "sample_id": "S-premature-041",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-041>"
+  },
+  {
+    "sample_id": "S-premature-042",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-042>"
+  },
+  {
+    "sample_id": "S-premature-043",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-043>"
+  },
+  {
+    "sample_id": "S-premature-044",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-044>"
+  },
+  {
+    "sample_id": "S-premature-045",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-045>"
+  },
+  {
+    "sample_id": "S-premature-046",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-046>"
+  },
+  {
+    "sample_id": "S-premature-047",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-047>"
+  },
+  {
+    "sample_id": "S-premature-048",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-048>"
+  },
+  {
+    "sample_id": "S-premature-049",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-049>"
+  },
+  {
+    "sample_id": "S-premature-050",
+    "declared_kinds": [
+      "premature"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-050>"
+  },
+  {
+    "sample_id": "S-missing-001",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-051>"
+  },
+  {
+    "sample_id": "S-missing-002",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-052>"
+  },
+  {
+    "sample_id": "S-missing-003",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-053>"
+  },
+  {
+    "sample_id": "S-missing-004",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-054>"
+  },
+  {
+    "sample_id": "S-missing-005",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-055>"
+  },
+  {
+    "sample_id": "S-missing-006",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-056>"
+  },
+  {
+    "sample_id": "S-missing-007",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-057>"
+  },
+  {
+    "sample_id": "S-missing-008",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-058>"
+  },
+  {
+    "sample_id": "S-missing-009",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-059>"
+  },
+  {
+    "sample_id": "S-missing-010",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-060>"
+  },
+  {
+    "sample_id": "S-missing-011",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-061>"
+  },
+  {
+    "sample_id": "S-missing-012",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-062>"
+  },
+  {
+    "sample_id": "S-missing-013",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-063>"
+  },
+  {
+    "sample_id": "S-missing-014",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-064>"
+  },
+  {
+    "sample_id": "S-missing-015",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-065>"
+  },
+  {
+    "sample_id": "S-missing-016",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-066>"
+  },
+  {
+    "sample_id": "S-missing-017",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-067>"
+  },
+  {
+    "sample_id": "S-missing-018",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-068>"
+  },
+  {
+    "sample_id": "S-missing-019",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-069>"
+  },
+  {
+    "sample_id": "S-missing-020",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-070>"
+  },
+  {
+    "sample_id": "S-missing-021",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-071>"
+  },
+  {
+    "sample_id": "S-missing-022",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-072>"
+  },
+  {
+    "sample_id": "S-missing-023",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-073>"
+  },
+  {
+    "sample_id": "S-missing-024",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-074>"
+  },
+  {
+    "sample_id": "S-missing-025",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-075>"
+  },
+  {
+    "sample_id": "S-missing-026",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-076>"
+  },
+  {
+    "sample_id": "S-missing-027",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-077>"
+  },
+  {
+    "sample_id": "S-missing-028",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-078>"
+  },
+  {
+    "sample_id": "S-missing-029",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-079>"
+  },
+  {
+    "sample_id": "S-missing-030",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-080>"
+  },
+  {
+    "sample_id": "S-missing-031",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-081>"
+  },
+  {
+    "sample_id": "S-missing-032",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-082>"
+  },
+  {
+    "sample_id": "S-missing-033",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-083>"
+  },
+  {
+    "sample_id": "S-missing-034",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-084>"
+  },
+  {
+    "sample_id": "S-missing-035",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-085>"
+  },
+  {
+    "sample_id": "S-missing-036",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-086>"
+  },
+  {
+    "sample_id": "S-missing-037",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-087>"
+  },
+  {
+    "sample_id": "S-missing-038",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-088>"
+  },
+  {
+    "sample_id": "S-missing-039",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-089>"
+  },
+  {
+    "sample_id": "S-missing-040",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-090>"
+  },
+  {
+    "sample_id": "S-missing-041",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-091>"
+  },
+  {
+    "sample_id": "S-missing-042",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-092>"
+  },
+  {
+    "sample_id": "S-missing-043",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-093>"
+  },
+  {
+    "sample_id": "S-missing-044",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-094>"
+  },
+  {
+    "sample_id": "S-missing-045",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-095>"
+  },
+  {
+    "sample_id": "S-missing-046",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-096>"
+  },
+  {
+    "sample_id": "S-missing-047",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-097>"
+  },
+  {
+    "sample_id": "S-missing-048",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-098>"
+  },
+  {
+    "sample_id": "S-missing-049",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-099>"
+  },
+  {
+    "sample_id": "S-missing-050",
+    "declared_kinds": [
+      "missing"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-100>"
+  },
+  {
+    "sample_id": "S-out_of_order-001",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-101>"
+  },
+  {
+    "sample_id": "S-out_of_order-002",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-102>"
+  },
+  {
+    "sample_id": "S-out_of_order-003",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-103>"
+  },
+  {
+    "sample_id": "S-out_of_order-004",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-104>"
+  },
+  {
+    "sample_id": "S-out_of_order-005",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-105>"
+  },
+  {
+    "sample_id": "S-out_of_order-006",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-106>"
+  },
+  {
+    "sample_id": "S-out_of_order-007",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-107>"
+  },
+  {
+    "sample_id": "S-out_of_order-008",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-108>"
+  },
+  {
+    "sample_id": "S-out_of_order-009",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-109>"
+  },
+  {
+    "sample_id": "S-out_of_order-010",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-110>"
+  },
+  {
+    "sample_id": "S-out_of_order-011",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-111>"
+  },
+  {
+    "sample_id": "S-out_of_order-012",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-112>"
+  },
+  {
+    "sample_id": "S-out_of_order-013",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-113>"
+  },
+  {
+    "sample_id": "S-out_of_order-014",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-114>"
+  },
+  {
+    "sample_id": "S-out_of_order-015",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-115>"
+  },
+  {
+    "sample_id": "S-out_of_order-016",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-116>"
+  },
+  {
+    "sample_id": "S-out_of_order-017",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-117>"
+  },
+  {
+    "sample_id": "S-out_of_order-018",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-118>"
+  },
+  {
+    "sample_id": "S-out_of_order-019",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-119>"
+  },
+  {
+    "sample_id": "S-out_of_order-020",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-120>"
+  },
+  {
+    "sample_id": "S-out_of_order-021",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-121>"
+  },
+  {
+    "sample_id": "S-out_of_order-022",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-122>"
+  },
+  {
+    "sample_id": "S-out_of_order-023",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-123>"
+  },
+  {
+    "sample_id": "S-out_of_order-024",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-124>"
+  },
+  {
+    "sample_id": "S-out_of_order-025",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-125>"
+  },
+  {
+    "sample_id": "S-out_of_order-026",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-126>"
+  },
+  {
+    "sample_id": "S-out_of_order-027",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-127>"
+  },
+  {
+    "sample_id": "S-out_of_order-028",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-128>"
+  },
+  {
+    "sample_id": "S-out_of_order-029",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-129>"
+  },
+  {
+    "sample_id": "S-out_of_order-030",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-130>"
+  },
+  {
+    "sample_id": "S-out_of_order-031",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-131>"
+  },
+  {
+    "sample_id": "S-out_of_order-032",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-132>"
+  },
+  {
+    "sample_id": "S-out_of_order-033",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-133>"
+  },
+  {
+    "sample_id": "S-out_of_order-034",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-134>"
+  },
+  {
+    "sample_id": "S-out_of_order-035",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-135>"
+  },
+  {
+    "sample_id": "S-out_of_order-036",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-136>"
+  },
+  {
+    "sample_id": "S-out_of_order-037",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-137>"
+  },
+  {
+    "sample_id": "S-out_of_order-038",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-138>"
+  },
+  {
+    "sample_id": "S-out_of_order-039",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-139>"
+  },
+  {
+    "sample_id": "S-out_of_order-040",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-140>"
+  },
+  {
+    "sample_id": "S-out_of_order-041",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-141>"
+  },
+  {
+    "sample_id": "S-out_of_order-042",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-142>"
+  },
+  {
+    "sample_id": "S-out_of_order-043",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-143>"
+  },
+  {
+    "sample_id": "S-out_of_order-044",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-144>"
+  },
+  {
+    "sample_id": "S-out_of_order-045",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-145>"
+  },
+  {
+    "sample_id": "S-out_of_order-046",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-146>"
+  },
+  {
+    "sample_id": "S-out_of_order-047",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-147>"
+  },
+  {
+    "sample_id": "S-out_of_order-048",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-148>"
+  },
+  {
+    "sample_id": "S-out_of_order-049",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-149>"
+  },
+  {
+    "sample_id": "S-out_of_order-050",
+    "declared_kinds": [
+      "out_of_order"
+    ],
+    "strategy": "auto_from_inject",
+    "domain": "transfusion",
+    "patient_placeholder": "<P-INJ-150>"
+  }
+]

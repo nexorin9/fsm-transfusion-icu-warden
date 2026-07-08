@@ -1,0 +1,52 @@
+{
+  "adapter_id": "vendor_c",
+  "version": "v1",
+  "description": "Vendor C — 中文键名（patient_姓名 → patient_placeholder）+ 全角字符归一（２０２６／０７／０１ → 2026-07-01；全角空格/全角冒号/全角破折号归一）。同一业务事件，字段名用中文 + 值用全角字符，模拟部分中医院 HIS 厂商导出格式。",
+  "normalize_full_width": true,
+  "field_map": {
+    "patient_姓名":      "patient_placeholder",
+    "操作员_编号":       "operator_id_placeholder",
+    "设备_编号":         "device_id_placeholder",
+    "就诊_编号":         "encounter_id",
+    "事件_类型":         "event_type",
+    "事件_时间":         "timestamp"
+  },
+  "nested_map": {
+    "transfusion": {
+      "血型_ABO":      "abo",
+      "血型_RH":       "rh",
+      "批次_编号":     "lot_id"
+    },
+    "icu": {
+      "样本_类型":     "sample_type",
+      "生命体征_名称": "vital_sign",
+      "测量_值":       "value",
+      "单位":          "unit",
+      "告警_标记":     "alert_flag"
+    }
+  },
+  "enum_map": {
+    "event_type": {
+      "核对前":        "precheck",
+      "交叉配血完成":  "crossmatch_done",
+      "血液发出":      "blood_issued",
+      "输血开始":      "transfusion_start",
+      "双人核对":      "double_sign",
+      "双人核对完成":  "double_sign_done",
+      "输血结束":      "transfusion_end",
+      "入院":          "admit",
+      "基线建立":      "baseline_set",
+      "监护循环":      "monitoring_loop",
+      "样本采集":      "sample_collected",
+      "告警评估":      "alert_evaluated",
+      "出院":          "discharge"
+    },
+    "domain": {
+      "输血": "transfusion",
+      "重症": "icu"
+    }
+  },
+  "defaults": {
+    "domain": "transfusion"
+  }
+}

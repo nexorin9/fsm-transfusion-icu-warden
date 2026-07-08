@@ -1,0 +1,51 @@
+{
+  "adapter_id": "vendor_a",
+  "version": "v1",
+  "description": "Vendor A — 英文驼峰命名（patientId / opId / devId / evtType / evtTime）。enum 全大写下划线。同一业务事件，字段名与 canonical 不同。",
+  "field_map": {
+    "patientId":     "patient_placeholder",
+    "opId":          "operator_id_placeholder",
+    "devId":         "device_id_placeholder",
+    "encounterId":   "encounter_id",
+    "evtType":       "event_type",
+    "evtTime":       "timestamp"
+  },
+  "nested_map": {
+    "transfusion": {
+      "BloodType":   "abo",
+      "RhFactor":    "rh",
+      "LotNo":       "lot_id"
+    },
+    "icu": {
+      "SampleKind":  "sample_type",
+      "VitalKey":    "vital_sign",
+      "VitalValue":  "value",
+      "UnitName":    "unit",
+      "IsAlert":     "alert_flag"
+    }
+  },
+  "enum_map": {
+    "event_type": {
+      "PRECHECK":           "precheck",
+      "CROSSMATCH_DONE":    "crossmatch_done",
+      "BLOOD_ISSUED":       "blood_issued",
+      "TRANSFUSION_START":  "transfusion_start",
+      "DOUBLE_SIGN":        "double_sign",
+      "DOUBLE_SIGN_DONE":   "double_sign_done",
+      "TRANSFUSION_END":    "transfusion_end",
+      "ADMIT":              "admit",
+      "BASELINE_SET":       "baseline_set",
+      "MONITORING_LOOP":    "monitoring_loop",
+      "SAMPLE_COLLECTED":   "sample_collected",
+      "ALERT_EVALUATED":    "alert_evaluated",
+      "DISCHARGE":          "discharge"
+    },
+    "domain": {
+      "TRANSFUSION": "transfusion",
+      "ICU":         "icu"
+    }
+  },
+  "defaults": {
+    "domain": "transfusion"
+  }
+}

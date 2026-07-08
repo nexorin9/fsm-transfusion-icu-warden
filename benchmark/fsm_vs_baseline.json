@@ -1,0 +1,24 @@
+{
+  "fsm": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "time_ms": 10.09
+  },
+  "baseline": {
+    "precision": 0.7306,
+    "recall": 0.94,
+    "f1": 0.8222,
+    "time_ms": 1.35
+  },
+  "samples": 150,
+  "kinds": [
+    "premature",
+    "missing",
+    "out_of_order"
+  ],
+  "seed": 20260708,
+  "fsm_mode": "cli",
+  "rejected": false,
+  "rejection_reason": null
+}

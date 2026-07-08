@@ -1,0 +1,51 @@
+{
+  "adapter_id": "vendor_b",
+  "version": "v1",
+  "description": "Vendor B — 英文首字母大写（PatientId / PractId / DevId / EventCode / EventTime / EncounterId）。enum 全小写连字符。同一业务事件，不同字段命名风格。",
+  "field_map": {
+    "PatientId":    "patient_placeholder",
+    "PractId":      "operator_id_placeholder",
+    "DevId":        "device_id_placeholder",
+    "EncounterId":  "encounter_id",
+    "EventCode":    "event_type",
+    "EventTime":    "timestamp"
+  },
+  "nested_map": {
+    "transfusion": {
+      "ABOType":     "abo",
+      "Rhesus":      "rh",
+      "LotNumber":   "lot_id"
+    },
+    "icu": {
+      "SampleClass": "sample_type",
+      "VitalName":   "vital_sign",
+      "Measured":    "value",
+      "UnitText":    "unit",
+      "Alert":       "alert_flag"
+    }
+  },
+  "enum_map": {
+    "event_type": {
+      "pre-check":          "precheck",
+      "crossmatch-done":    "crossmatch_done",
+      "blood-issued":       "blood_issued",
+      "transfusion-start":  "transfusion_start",
+      "double-sign":        "double_sign",
+      "double-sign-done":   "double_sign_done",
+      "transfusion-end":    "transfusion_end",
+      "admit":              "admit",
+      "baseline-set":       "baseline_set",
+      "monitoring-loop":    "monitoring_loop",
+      "sample-collected":   "sample_collected",
+      "alert-evaluated":    "alert_evaluated",
+      "discharge":          "discharge"
+    },
+    "domain": {
+      "trans": "transfusion",
+      "icu":   "icu"
+    }
+  },
+  "defaults": {
+    "domain": "icu"
+  }
+}

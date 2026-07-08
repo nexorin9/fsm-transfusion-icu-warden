@@ -1,0 +1,83 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fsm-warden-llm"
+version = "0.1.0"
+description = "临床翻译层（Persona）——把 FSM 漏洞归因转写为三句话中文沟通稿，受控 prompt + 可插拔 LLM adapter + offline mock 兜底"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "ChaosForge / fsm-warden" },
+]
+keywords = [
+    "fsm-warden",
+    "transfusion",
+    "icu",
+    "clinical-translator",
+    "llm-adapter",
+    "chinese-readability",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Healthcare Industry",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Chinese (Simplified)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "pydantic>=2.0,<3.0",
+    "jinja2>=3.1,<4.0",
+    "requests>=2.30,<3.0",
+]
+
+[project.optional-dependencies]
+# 本地 7B ollama 适配（可选，CI/默认安装不依赖）
+ollama = [
+    "requests>=2.30,<3.0",
+]
+# 文档 + 类型检查（仅开发期需要）
+dev = [
+    "pytest>=7.4,<10.0",
+    "pytest-cov>=4.1,<7.0",
+    "mypy>=1.7,<2.0",
+    "ruff>=0.1,<1.0",
+    "types-requests>=2.31",
+]
+
+[project.scripts]
+# fsm-warden-translate = "fsm_warden_translate.__main__:main"
+
+[tool.setuptools]
+packages = ["persona_lib", "persona_lib.adapters"]
+# 兼容 src 布局：persona_lib 仍然位于 llm/ 根目录（与 Go 引擎合约对齐）
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["*_test.py", "test_*.py"]
+python_functions = ["test_*"]
+python_classes = ["Test*"]
+addopts = "-ra --strict-markers --tb=short"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "ASYNC"]
+ignore = [
+    "E501",  # line-length 由 formatter 处理
+    "B008",  # FastAPI-style 依赖注入模式不在本项目内
+]
+
+[tool.mypy]
+python_version = "3.10"
+strict_optional = true
+warn_unused_ignores = true
+ignore_missing_imports = true

@@ -1,0 +1,398 @@
+{
+  "generated_at": "2026-07-08T18:51:22+08:00",
+  "source": "samples/transfusion.injected.jsonl",
+  "rule_version": "v1",
+  "province_id": "DEFAULT",
+  "events": [
+    {
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-001\u003e",
+      "event_type": "precheck",
+      "timestamp": "2026-07-01T08:00:00Z",
+      "line_no": 1,
+      "has_violation": true,
+      "violation_kind": "premature"
+    },
+    {
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-001\u003e",
+      "event_type": "blood_issued",
+      "timestamp": "2026-07-01T08:01:00Z",
+      "line_no": 2,
+      "has_violation": true,
+      "violation_kind": "premature",
+      "severity": 1
+    }
+  ],
+  "violations": [
+    {
+      "kind": "premature",
+      "severity": 0,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-001\u003e",
+      "event_index": 1,
+      "event_type": "blood_issued",
+      "current_state": "idle",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T08:00:00Z"
+    },
+    {
+      "kind": "premature",
+      "severity": 1,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-001\u003e",
+      "event_index": 2,
+      "event_type": "blood_issued",
+      "current_state": "idle",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T08:01:00Z"
+    },
+    {
+      "kind": "premature",
+      "severity": 2,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-001\u003e",
+      "event_index": 3,
+      "event_type": "blood_issued",
+      "current_state": "idle",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T08:02:00Z"
+    },
+    {
+      "kind": "premature",
+      "severity": 2,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-001\u003e",
+      "event_index": 4,
+      "event_type": "blood_issued",
+      "current_state": "idle",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T08:03:00Z"
+    },
+    {
+      "kind": "premature",
+      "severity": 3,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-001\u003e",
+      "event_index": 5,
+      "event_type": "blood_issued",
+      "current_state": "idle",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T08:04:00Z"
+    },
+    {
+      "kind": "out_of_order",
+      "severity": 1,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-002\u003e",
+      "event_index": 1,
+      "event_type": "precheck",
+      "current_state": "transfusion_end",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T09:00:00Z"
+    },
+    {
+      "kind": "out_of_order",
+      "severity": 1,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-002\u003e",
+      "event_index": 2,
+      "event_type": "precheck",
+      "current_state": "transfusion_end",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T09:01:00Z"
+    },
+    {
+      "kind": "out_of_order",
+      "severity": 2,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-002\u003e",
+      "event_index": 3,
+      "event_type": "precheck",
+      "current_state": "transfusion_end",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T09:02:00Z"
+    },
+    {
+      "kind": "out_of_order",
+      "severity": 2,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-002\u003e",
+      "event_index": 4,
+      "event_type": "precheck",
+      "current_state": "transfusion_end",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T09:03:00Z"
+    },
+    {
+      "kind": "out_of_order",
+      "severity": 2,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-002\u003e",
+      "event_index": 5,
+      "event_type": "precheck",
+      "current_state": "transfusion_end",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T09:04:00Z"
+    },
+    {
+      "kind": "missing",
+      "severity": 1,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-003\u003e",
+      "event_index": 1,
+      "event_type": "\u003c\u003cmissing\u003e\u003e",
+      "current_state": "precheck_done",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T10:00:00Z"
+    },
+    {
+      "kind": "missing",
+      "severity": 2,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-003\u003e",
+      "event_index": 2,
+      "event_type": "\u003c\u003cmissing\u003e\u003e",
+      "current_state": "precheck_done",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T10:01:00Z"
+    },
+    {
+      "kind": "missing",
+      "severity": 3,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-003\u003e",
+      "event_index": 3,
+      "event_type": "\u003c\u003cmissing\u003e\u003e",
+      "current_state": "precheck_done",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T10:02:00Z"
+    },
+    {
+      "kind": "missing",
+      "severity": 3,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-003\u003e",
+      "event_index": 4,
+      "event_type": "\u003c\u003cmissing\u003e\u003e",
+      "current_state": "precheck_done",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T10:03:00Z"
+    },
+    {
+      "kind": "missing",
+      "severity": 3,
+      "domain": "transfusion",
+      "patient_placeholder": "\u003cP-EX-003\u003e",
+      "event_index": 5,
+      "event_type": "\u003c\u003cmissing\u003e\u003e",
+      "current_state": "precheck_done",
+      "attribution": "",
+      "chain": null,
+      "timestamp": "2026-07-01T10:04:00Z"
+    },
+    {
+      "kind": "timestamp_drift",
+      "severity": 1,
+      "domain": "icu",
+      "patient_placeholder": "\u003cP-EX-004\u003e",
+      "event_index": 1,
+      "event_type": "sample_collected",
+      "current_state": "monitoring_loop",
+      "attribution": "",
+      "chain": [
+        "事件 sample_collected 到达",
+        "FSM 当时位于 monitoring_loop",
+        "相邻事件时间锚 gap=312s \u003e 300s 超过规则阈值",
+        "归因: 时间锚不可信，需核对设备时钟"
+      ],
+      "timestamp": "2026-07-01T11:00:00Z"
+    },
+    {
+      "kind": "timestamp_drift",
+      "severity": 1,
+      "domain": "icu",
+      "patient_placeholder": "\u003cP-EX-004\u003e",
+      "event_index": 2,
+      "event_type": "sample_collected",
+      "current_state": "monitoring_loop",
+      "attribution": "",
+      "chain": [
+        "事件 sample_collected 到达",
+        "FSM 当时位于 monitoring_loop",
+        "相邻事件时间锚 gap=312s \u003e 300s 超过规则阈值",
+        "归因: 时间锚不可信，需核对设备时钟"
+      ],
+      "timestamp": "2026-07-01T11:01:00Z"
+    },
+    {
+      "kind": "timestamp_drift",
+      "severity": 1,
+      "domain": "icu",
+      "patient_placeholder": "\u003cP-EX-004\u003e",
+      "event_index": 3,
+      "event_type": "sample_collected",
+      "current_state": "monitoring_loop",
+      "attribution": "",
+      "chain": [
+        "事件 sample_collected 到达",
+        "FSM 当时位于 monitoring_loop",
+        "相邻事件时间锚 gap=312s \u003e 300s 超过规则阈值",
+        "归因: 时间锚不可信，需核对设备时钟"
+      ],
+      "timestamp": "2026-07-01T11:02:00Z"
+    },
+    {
+      "kind": "timestamp_drift",
+      "severity": 1,
+      "domain": "icu",
+      "patient_placeholder": "\u003cP-EX-004\u003e",
+      "event_index": 4,
+      "event_type": "sample_collected",
+      "current_state": "monitoring_loop",
+      "attribution": "",
+      "chain": [
+        "事件 sample_collected 到达",
+        "FSM 当时位于 monitoring_loop",
+        "相邻事件时间锚 gap=312s \u003e 300s 超过规则阈值",
+        "归因: 时间锚不可信，需核对设备时钟"
+      ],
+      "timestamp": "2026-07-01T11:03:00Z"
+    },
+    {
+      "kind": "timestamp_drift",
+      "severity": 1,
+      "domain": "icu",
+      "patient_placeholder": "\u003cP-EX-004\u003e",
+      "event_index": 5,
+      "event_type": "sample_collected",
+      "current_state": "monitoring_loop",
+      "attribution": "",
+      "chain": [
+        "事件 sample_collected 到达",
+        "FSM 当时位于 monitoring_loop",
+        "相邻事件时间锚 gap=312s \u003e 300s 超过规则阈值",
+        "归因: 时间锚不可信，需核对设备时钟"
+      ],
+      "timestamp": "2026-07-01T11:04:00Z"
+    },
+    {
+      "kind": "data_blank",
+      "severity": 1,
+      "domain": "icu",
+      "patient_placeholder": "\u003cP-EX-005\u003e",
+      "event_index": 1,
+      "event_type": "baseline_set",
+      "current_state": "admit",
+      "attribution": "",
+      "chain": [
+        "事件 baseline_set 到达",
+        "关键字段 patient_placeholder 缺失",
+        "归因: 数据空白 (data_blank)"
+      ],
+      "timestamp": "2026-07-01T12:00:00Z"
+    },
+    {
+      "kind": "data_blank",
+      "severity": 1,
+      "domain": "icu",
+      "patient_placeholder": "\u003cP-EX-005\u003e",
+      "event_index": 2,
+      "event_type": "baseline_set",
+      "current_state": "admit",
+      "attribution": "",
+      "chain": [
+        "事件 baseline_set 到达",
+        "关键字段 patient_placeholder 缺失",
+        "归因: 数据空白 (data_blank)"
+      ],
+      "timestamp": "2026-07-01T12:01:00Z"
+    },
+    {
+      "kind": "data_blank",
+      "severity": 1,
+      "domain": "icu",
+      "patient_placeholder": "\u003cP-EX-005\u003e",
+      "event_index": 3,
+      "event_type": "baseline_set",
+      "current_state": "admit",
+      "attribution": "",
+      "chain": [
+        "事件 baseline_set 到达",
+        "关键字段 patient_placeholder 缺失",
+        "归因: 数据空白 (data_blank)"
+      ],
+      "timestamp": "2026-07-01T12:02:00Z"
+    },
+    {
+      "kind": "data_blank",
+      "severity": 1,
+      "domain": "icu",
+      "patient_placeholder": "\u003cP-EX-005\u003e",
+      "event_index": 4,
+      "event_type": "baseline_set",
+      "current_state": "admit",
+      "attribution": "",
+      "chain": [
+        "事件 baseline_set 到达",
+        "关键字段 patient_placeholder 缺失",
+        "归因: 数据空白 (data_blank)"
+      ],
+      "timestamp": "2026-07-01T12:03:00Z"
+    },
+    {
+      "kind": "data_blank",
+      "severity": 2,
+      "domain": "icu",
+      "patient_placeholder": "\u003cP-EX-005\u003e",
+      "event_index": 5,
+      "event_type": "baseline_set",
+      "current_state": "admit",
+      "attribution": "",
+      "chain": [
+        "事件 baseline_set 到达",
+        "关键字段 patient_placeholder 缺失",
+        "归因: 数据空白 (data_blank)"
+      ],
+      "timestamp": "2026-07-01T12:04:00Z"
+    }
+  ],
+  "visual_summary": {
+    "total_violations": 25,
+    "kind_counts": {
+      "data_blank": 5,
+      "missing": 5,
+      "out_of_order": 5,
+      "premature": 5,
+      "timestamp_drift": 5,
+      "unknown_event": 0
+    },
+    "severity_counts": {
+      "0": 1,
+      "1": 13,
+      "2": 7,
+      "3": 4
+    },
+    "domain_counts": {
+      "icu": 10,
+      "transfusion": 15
+    },
+    "headline": "共 25 条漏洞：5 超前 / 5 错序 / 5 缺失 / 5 时间漂移 / 5 数据空白；飞检重点 4 条",
+    "top_kind": "premature",
+    "top_kind_count": 5
+  }
+}

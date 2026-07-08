@@ -1,0 +1,18 @@
+{
+  "events": 3000,
+  "encounters": 60,
+  "transfusion_events": 1500,
+  "icu_events": 1500,
+  "unknown_events": 0,
+  "violations": 51,
+  "kind_counts": {
+    "missing": 51
+  },
+  "severity_counts": {
+    "3": 51
+  },
+  "domain_counts": {
+    "icu": 19,
+    "transfusion": 32
+  }
+}

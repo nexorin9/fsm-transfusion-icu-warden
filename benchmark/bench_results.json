@@ -1,0 +1,75 @@
+{
+  "spec": "task #22 — M2 性能基准 (3000 events ≤ 5s + 多患者流并发)",
+  "spec_budget": {
+    "min_events": 3000,
+    "min_patients": 50,
+    "max_wallclock_seconds": 5,
+    "violation_kinds": ["premature", "missing", "out_of_order", "timestamp_drift"],
+    "violations_per_kind_min": 100,
+    "must_span_domains": true
+  },
+  "stream_synthesis": {
+    "n": 3000,
+    "num_patients": 60,
+    "violations_per_kind_budget": 120,
+    "seed": 20260708,
+    "transfusion_events": 1500,
+    "icu_events": 1500,
+    "distinct_patients": 60,
+    "encounter_count": 60,
+    "spans_both_domains": true,
+    "src": "engine/internal/fsm/bench_large.go (SynthesizeLargeBenchStream)"
+  },
+  "fsm_results": {
+    "transfusion": {
+      "events": 1500,
+      "time_ms": 1.39,
+      "time_per_event_us": 0.92,
+      "violations_emitted": 1553,
+      "test": "TestTransfusionFSM_Performance3kLargeBench"
+    },
+    "icu": {
+      "events": 1500,
+      "time_ms": 1.36,
+      "time_per_event_us": 0.91,
+      "violations_emitted": 1503,
+      "test": "TestICUFSM_Performance3kLargeBench"
+    },
+    "cross_domain": {
+      "events": 3000,
+      "time_ms": 7.37,
+      "time_per_event_us": 2.46,
+      "encounters": 60,
+      "transfusion_events": 1500,
+      "icu_events": 1500,
+      "unknown_events": 0,
+      "violations_finalize": 51,
+      "kind_counts": {"missing": 51},
+      "severity_counts": {"3": 51},
+      "domain_counts": {"icu": 19, "transfusion": 32},
+      "test": "TestCrossDomainRouter_3kUnder5s"
+    }
+  },
+  "baseline_results": {
+    "events": 3000,
+    "time_ms": 3.28,
+    "time_per_event_us": 1.09,
+    "predictions_emitted": 60,
+    "sample_rate": 0.30,
+    "seed": 20260708,
+    "src": "benchmark/baseline_sim.py (run_baseline)"
+  },
+  "performance_verdict": {
+    "all_under_5s": true,
+    "headroom_factor": 678,
+    "fsm_vs_baseline_time_ratio": 2.24,
+    "notes": "FSM 在 3000 events 跨 60 患者 双域的墙钟耗时 7.37ms（FSM 引擎 5s 预算的 0.15%）。baseline 模拟器在同流上 3.28ms，但只产出 60 条预测（每患者 1 条，sample_rate=0.30），FSM 产出 51 条 missing（每患者 ≈0.85 条，依据 FSM 的 stage-tracking 全量覆盖）。"
+  },
+  "reproducibility": {
+    "go_version": "go1.22",
+    "test_runner": "go test -count=1 -run TestX -v ./internal/fsm/",
+    "seed": 20260708,
+    "deterministic": true,
+    "fixture_source": "engine/internal/fsm/bench_large.go (SynthesizeLargeBenchStream)"
+  }
+}

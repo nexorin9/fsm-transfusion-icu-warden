@@ -1,0 +1,8 @@
+{"domain":"transfusion","patient_placeholder":"P-EX-FIX-001","event_type":"precheck","timestamp":"2026-07-08T10:00:00Z","operator_id_placeholder":"N-EX-100","encounter_id":"ENC-FIX-001"}
+{"domain":"transfusion","patient_placeholder":"","event_type":"crossmatch_done","timestamp":"2026-07-08T10:01:00Z","operator_id_placeholder":"N-EX-101","encounter_id":"ENC-FIX-001"}
+{"domain":"transfusion","patient_placeholder":"P-EX-FIX-001","event_type":"","timestamp":"2026-07-08T10:02:00Z","operator_id_placeholder":"N-EX-102","encounter_id":"ENC-FIX-001"}
+{"domain":"transfusion","patient_placeholder":"P-EX-FIX-001","event_type":"blood_issued","timestamp":"2026-07-08T10:03:00Z","operator_id_placeholder":"N-EX-103","encounter_id":"ENC-FIX-001"}
+{"domain":"transfusion","patient_placeholder":"P-EX-FIX-001","event_type":"transfusion_start","timestamp":"0001-01-01T00:00:00Z","operator_id_placeholder":"N-EX-104","encounter_id":"ENC-FIX-001"}
+{"domain":"transfusion","patient_placeholder":"P-EX-FIX-001","event_type":"transfusion_start","timestamp":"2026-07-08T10:05:00Z","operator_id_placeholder":"","encounter_id":"ENC-FIX-001"}
+{"domain":"transfusion","patient_placeholder":"P-EX-FIX-001","event_type":"double_sign_done","timestamp":"2026-07-08T10:06:00Z","operator_id_placeholder":"N-EX-105","encounter_id":"ENC-FIX-001"}
+{"domain":"transfusion","patient_placeholder":"P-EX-FIX-001","event_type":"transfusion_end","timestamp":"2026-07-08T10:07:00Z","operator_id_placeholder":"N-EX-106","encounter_id":"ENC-FIX-001"}

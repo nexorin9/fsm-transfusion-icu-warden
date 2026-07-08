@@ -1,0 +1,82 @@
+{
+  "domain": "transfusion",
+  "province_id": "DEFAULT",
+  "version": "v1",
+  "description": "全国默认输血核对事件流 FSM 规则。状态机显式枚举合法迁移；任何不在表中的 (current_state, event_type) 组合都被归因为 violation，区分 premature / out_of_order / missing 三类。",
+  "states": [
+    "idle",
+    "precheck_done",
+    "crossmatch_done",
+    "blood_issued",
+    "transfusion_start",
+    "double_sign_done",
+    "transfusion_end"
+  ],
+  "events": {
+    "precheck":        "precheck_done",
+    "crossmatch_done": "crossmatch_done",
+    "blood_issued":    "blood_issued",
+    "transfusion_start": "transfusion_start",
+    "double_sign_done":  "double_sign_done",
+    "transfusion_end":   "transfusion_end"
+  },
+  "transitions": {
+    "idle": {
+      "precheck": "precheck_done"
+    },
+    "precheck_done": {
+      "crossmatch_done": "crossmatch_done"
+    },
+    "crossmatch_done": {
+      "blood_issued": "blood_issued"
+    },
+    "blood_issued": {
+      "transfusion_start": "transfusion_start"
+    },
+    "transfusion_start": {
+      "double_sign_done": "double_sign_done"
+    },
+    "double_sign_done": {
+      "transfusion_end": "transfusion_end"
+    },
+    "transfusion_end": {}
+  },
+  "stage_order": [
+    "idle",
+    "precheck_done",
+    "crossmatch_done",
+    "blood_issued",
+    "transfusion_start",
+    "double_sign_done",
+    "transfusion_end"
+  ],
+  "severity": {
+    "premature":    2,
+    "out_of_order": 2,
+    "missing":      3,
+    "timestamp_drift": 1,
+    "data_blank":   1
+  },
+  "severity_overrides": {
+    "timestamp_drift": 1
+  },
+  "attribution_templates": {
+    "premature":    "事件 {event_type} 在阶段 {current_state} 就已发生，但流程上应在 {expected_state} 之后才允许",
+    "out_of_order": "事件 {event_type} 在阶段 {current_state} 到达，但流程上应在 {expected_state} 之前",
+    "missing":      "事件流结束时未观察到 {expected_state}，缺少关键步骤",
+    "timestamp_drift":  "事件 {event_type} 时间戳与上一事件相差 {field}（阈值 max_drift_seconds=300）",
+    "data_blank":   "事件缺关键字段 {field}，无法纳入流程归因",
+    "unknown_event": "事件类型 {event_type} 不在规则白名单内"
+  },
+  "max_drift_seconds": 300,
+  "double_sign": {
+    "enabled": false,
+    "note": "在 default 规则中双人核对由 double_sign_done 单事件承担；sub-FSM 嵌入留待 task #18 / #4 增强"
+  },
+  "required_fields": [
+    "patient_placeholder",
+    "event_type",
+    "timestamp",
+    "operator_id_placeholder"
+  ]
+}

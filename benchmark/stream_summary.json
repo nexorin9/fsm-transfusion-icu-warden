@@ -1,0 +1,14 @@
+{
+  "total_events": 3000,
+  "distinct_patients": 60,
+  "transfusion_events": 1500,
+  "icu_events": 1500,
+  "encounter_count": 60,
+  "normal_events": 145,
+  "violations_by_kind": {
+    "missing": 473,
+    "out_of_order": 2382,
+    "premature": 0,
+    "timestamp_drift": 0
+  }
+}

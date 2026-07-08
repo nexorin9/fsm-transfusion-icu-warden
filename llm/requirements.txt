@@ -1,0 +1,20 @@
+# fsm-warden 临床翻译层（persona_lib）运行期依赖
+#
+# 安装：pip install -r requirements.txt
+# 验证：python -c "import pydantic, jinja2, requests; print('ok')"
+#
+# 版本范围按 pyproject.toml [project.dependencies] 同步
+
+# 数据契约与校验（pydantic v2）
+pydantic>=2.0,<3.0
+
+# 模板渲染（attribution 链 → 三句话段落）
+jinja2>=3.1,<4.0
+
+# 仅用于云端 / Ollama HTTP adapter；offline 模式不依赖网络
+requests>=2.30,<3.0
+
+# ----------------------------------------------------------------------
+# 可选：仅在跑 pytest 时需要（不属于运行期）
+# pytest>=7.4,<10.0
+# pytest-cov>=4.1,<7.0

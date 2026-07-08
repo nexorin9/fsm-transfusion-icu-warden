@@ -1,0 +1,82 @@
+{
+  "domain": "transfusion",
+  "province_id": "GD",
+  "version": "v1",
+  "description": "广东省版本输血核对事件流 FSM 规则。在 default 基础上：双人核对必须由 2 个不同的 operator_id_placeholder 完成（sub-FSM），广东版额外要求前后两人操作者占位不能相同（更严的同操作者拦截）。",
+  "inherits": "transfusion.default.json",
+  "states": [
+    "idle",
+    "precheck_done",
+    "crossmatch_done",
+    "double_sign_pending",
+    "blood_issued",
+    "transfusion_start",
+    "double_sign_done",
+    "transfusion_end"
+  ],
+  "events": {
+    "precheck":        "precheck_done",
+    "crossmatch_done": "crossmatch_done",
+    "blood_issued":    "blood_issued",
+    "transfusion_start": "transfusion_start",
+    "double_sign":       "double_sign_pending",
+    "double_sign_done":  "double_sign_done",
+    "transfusion_end":   "transfusion_end"
+  },
+  "transitions": {
+    "idle": {
+      "precheck": "precheck_done"
+    },
+    "precheck_done": {
+      "crossmatch_done": "crossmatch_done"
+    },
+    "crossmatch_done": {
+      "double_sign": "double_sign_pending"
+    },
+    "double_sign_pending": {
+      "double_sign": "double_sign_pending",
+      "double_sign_done": "double_sign_done"
+    },
+    "double_sign_done": {
+      "blood_issued": "blood_issued"
+    },
+    "blood_issued": {
+      "transfusion_start": "transfusion_start"
+    },
+    "transfusion_start": {
+      "transfusion_end": "transfusion_end"
+    },
+    "transfusion_end": {}
+  },
+  "stage_order": [
+    "idle",
+    "precheck_done",
+    "crossmatch_done",
+    "double_sign_pending",
+    "double_sign_done",
+    "blood_issued",
+    "transfusion_start",
+    "transfusion_end"
+  ],
+  "severity": {
+    "premature":    2,
+    "out_of_order": 2,
+    "missing":      3,
+    "timestamp_drift": 1,
+    "data_blank":   1
+  },
+  "attribution_templates": {
+    "premature":    "[GD] 事件 {event_type} 在阶段 {current_state} 就已发生，但流程上应在 {expected_state} 之后才允许",
+    "out_of_order": "[GD] 事件 {event_type} 在阶段 {current_state} 到达，但流程上应在 {expected_state} 之前",
+    "missing":      "[GD] 事件流结束时未观察到 {expected_state}，缺少关键步骤",
+    "data_blank":   "[GD] 事件缺关键字段 {field}",
+    "unknown_event": "[GD] 事件类型 {event_type} 不在 GD 规则白名单内"
+  },
+  "max_drift_seconds": 300,
+  "double_sign": {
+    "enabled": true,
+    "required_operators": 2,
+    "distinct_required": true,
+    "note": "广东版强制双人核对：double_sign 事件必须出现 ≥2 次且 operator_id_placeholder 互不相同"
+  }
+}
